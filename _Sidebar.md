@@ -1,18 +1,18 @@
-## [Installation]()
+## [Installation](https://github.com/EricAndrechek/homebridge-display/wiki/Installation)
 
-## [Custom Settings](/Custom-Settings)
+## [Custom Settings](https://github.com/EricAndrechek/homebridge-display/wiki/Custom-Settings)
 
-## Widgets
-* [Accessory Control]()
-* [Blank]()
-* [Calculator]()
-* [Lyrics]()
-* [News]()
-* [Spotify]()
-* [Weather]()
+## [Widgets](https://github.com/EricAndrechek/homebridge-display/wiki/Widgets)
+* [Accessory Control](https://github.com/EricAndrechek/homebridge-display/wiki/Accessory-Control)
+* [Blank](https://github.com/EricAndrechek/homebridge-display/wiki/Blank)
+* [Calculator](https://github.com/EricAndrechek/homebridge-display/wiki/Calculator)
+* [Lyrics](https://github.com/EricAndrechek/homebridge-display/wiki/Lyrics)
+* [News](https://github.com/EricAndrechek/homebridge-display/wiki/News)
+* [Spotify](https://github.com/EricAndrechek/homebridge-display/wiki/Spotify)
+* [Weather](https://github.com/EricAndrechek/homebridge-display/wiki/Weather)
 
-***[+ Add a widget request]()***
+***[+ Add a widget request](https://github.com/EricAndrechek/homebridge-display/issues/new?assignees=&labels=widget+request&template=widget-request.md&title=)***
 
-## [Support]()
+## [Support](https://github.com/EricAndrechek/homebridge-display/wiki/Support)
 
 
