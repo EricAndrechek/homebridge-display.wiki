@@ -1,6 +1,6 @@
 ## [Installation]()
 
-## [Custom Settings]()
+## [Custom Settings](/Custom-Settings)
 
 ## Widgets
 * [Accessory Control]()
