@@ -1,4 +1,4 @@
-## [Installation](https://github.com/EricAndrechek/homebridge-display/wiki/Installation)
+## [Getting Started](https://github.com/EricAndrechek/homebridge-display/wiki/Installation)
 
 ## [Custom Settings](https://github.com/EricAndrechek/homebridge-display/wiki/Custom-Settings)
 
