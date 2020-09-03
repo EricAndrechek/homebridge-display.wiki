@@ -10,9 +10,6 @@
 * [News](https://github.com/EricAndrechek/homebridge-display/wiki/News)
 * [Spotify](https://github.com/EricAndrechek/homebridge-display/wiki/Spotify)
 * [Weather](https://github.com/EricAndrechek/homebridge-display/wiki/Weather)
-
-***[View future widget progress](https://github.com/EricAndrechek/homebridge-display/projects/2)***
-
 ***[+ Add a widget request](https://github.com/EricAndrechek/homebridge-display/issues/new?assignees=&labels=widget+request&template=widget-request.md&title=)***
 
 ## [Support](https://github.com/EricAndrechek/homebridge-display/wiki/Support)
