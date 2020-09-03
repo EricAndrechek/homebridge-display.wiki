@@ -1,6 +1,6 @@
-## [Getting Started](https://github.com/EricAndrechek/homebridge-display/wiki/Installation)
-
-## [Custom Settings](https://github.com/EricAndrechek/homebridge-display/wiki/Custom-Settings)
+## Getting Started
+* [Installation](https://github.com/EricAndrechek/homebridge-display/wiki/Installation)
+* [Custom Settings](https://github.com/EricAndrechek/homebridge-display/wiki/Custom-Settings)
 
 ## [Widgets](https://github.com/EricAndrechek/homebridge-display/wiki/Widgets)
 * [Accessory Control](https://github.com/EricAndrechek/homebridge-display/wiki/Accessory-Control)
