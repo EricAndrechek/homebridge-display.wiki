@@ -1,5 +1,11 @@
 ### Current Widgets:
-
+* [Accessory Control](https://github.com/EricAndrechek/homebridge-display/wiki/Accessory-Control)
+* [Blank](https://github.com/EricAndrechek/homebridge-display/wiki/Blank)
+* [Calculator](https://github.com/EricAndrechek/homebridge-display/wiki/Calculator)
+* [Lyrics](https://github.com/EricAndrechek/homebridge-display/wiki/Lyrics)
+* [News](https://github.com/EricAndrechek/homebridge-display/wiki/News)
+* [Spotify](https://github.com/EricAndrechek/homebridge-display/wiki/Spotify)
+* [Weather](https://github.com/EricAndrechek/homebridge-display/wiki/Weather)
 
 ### Future Widgets:
 Click [here](https://github.com/EricAndrechek/homebridge-display/projects/2) to see my GitHub Projects Board for widgets I'm in the process of adding or have future plans to add.
