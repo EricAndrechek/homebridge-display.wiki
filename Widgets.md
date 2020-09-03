@@ -1,3 +1,9 @@
+For all features, bugs, and widgets, you can view their progress in their respective [project boards](https://github.com/EricAndrechek/homebridge-display/projects).
+
+**If you would like to increase the priority of an issue, add a 👍 to the initial issue creation comment. The more 👍 an issue has, the higher priority it will be on my list of things to work on.**
+
+You can also subscribe to a specific issue (feature request, bug report, or widget request) to be notified of when I begin working on it, how the progress is going, and when it is finished.
+
 ### Current Widgets:
 * [Accessory Control](https://github.com/EricAndrechek/homebridge-display/wiki/Accessory-Control)
 * [Blank](https://github.com/EricAndrechek/homebridge-display/wiki/Blank)
