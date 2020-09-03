@@ -1,0 +1,2 @@
+### Lyrics
+Displays the lyrics to the currently playing media on the display. Currently, it only works with Spotify, as that is the only media integration finished, but it is set up to work properly with any future media integrated. When the music stops, the lyrics are hidden. Lyrics are not available or may be inaccurate for many songs.
