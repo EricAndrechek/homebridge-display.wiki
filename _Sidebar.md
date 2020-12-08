@@ -9,6 +9,7 @@
 * [Lyrics](https://github.com/EricAndrechek/homebridge-display/wiki/Lyrics)
 * [News](https://github.com/EricAndrechek/homebridge-display/wiki/News)
 * [Spotify](https://github.com/EricAndrechek/homebridge-display/wiki/Spotify)
+* [Sonos](https://github.com/EricAndrechek/homebridge-display/wiki/Sonos)
 * [Weather](https://github.com/EricAndrechek/homebridge-display/wiki/Weather)
 
 ***[+ Add a widget request](https://github.com/EricAndrechek/homebridge-display/issues/new?assignees=&labels=widget+request&template=widget-request.md&title=)***
