@@ -1,3 +1,3 @@
 ### Sonos
 
-To integrate your display with Sonos and show what is currently playing, you will need to create a Sonos Integration Key [here](https://integration.sonos.com/integrations).
+The Sonos widget is currently under development, so if you are interested in helping to get this widget working and have a Sonos or the means to donate to me and allow me to purchase one, please reach out or go ahead and donate!
