@@ -6,6 +6,7 @@
 * [Accessory Control](https://github.com/EricAndrechek/homebridge-display/wiki/Accessory-Control)
 * [Blank](https://github.com/EricAndrechek/homebridge-display/wiki/Blank)
 * [Calculator](https://github.com/EricAndrechek/homebridge-display/wiki/Calculator)
+* [Clock](https://github.com/EricAndrechek/homebridge-display/wiki/Clock)
 * [Lyrics](https://github.com/EricAndrechek/homebridge-display/wiki/Lyrics)
 * [News](https://github.com/EricAndrechek/homebridge-display/wiki/News)
 * [Spotify](https://github.com/EricAndrechek/homebridge-display/wiki/Spotify)
